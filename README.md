@@ -52,4 +52,3 @@ The Canon imageCLASS 2200 Copier is the top product. Three of the top 10 sellers
 
 ## Author
 Ajay Lodha
-CIN: FIT/DEC26/DS24996
