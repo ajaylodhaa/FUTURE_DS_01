@@ -1,5 +1,6 @@
 # FUTURE_DS_01
 Sales performance analysis of business data using Python: revenue trends, top products, categories and regional performance. Data Science & Analytics internship task at Future Interns.
+
 # Business Sales Performance Analytics
 
 Task 1 of my Data Science & Analytics internship at Future Interns. I analyzed four years of retail sales data (2014 to 2017) to find what drives revenue and where profit is being lost.
